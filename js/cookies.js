@@ -74,7 +74,7 @@ export function initCookies() {
     const { consent } = button.dataset;
     save(consent === 'save' ? toggle.checked : consent === 'yes');
     button.closest('dialog')?.close();
-    if (document.activeElement === document.body) $('.linkish').focus({ preventScroll: true });
+    if (document.activeElement === document.body) $('.legal-links a').focus({ preventScroll: true });
   });
 
   addEventListener('resize', reserveSpace);
